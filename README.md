@@ -43,7 +43,7 @@ This project demonstrates practical knowledge of Java programming, GUI design, o
 
 <!-- Add your calculator screenshot here -->
 
-<p align="center">   <img src="screenshots/calculator.png" alt="Desktop GUI Calculator Screenshot" width="400"/> </p>
+<p align="center">   <img src="Screenshots/calculator.png" alt="Desktop GUI Calculator Screenshot" width="400"/> </p>
 
 <p align="center">   <i>Desktop GUI Calculator – Application Interface</i> </p>
 
@@ -87,10 +87,6 @@ This project was developed as a practical learning experience to strengthen Java
 ## 👩‍💻 Developer
 
 **Dilmi Sevindi**
-
-- GitHub: [@DilmiSevindi](https://github.com/DilmiSevindi)
-- LinkedIn: [Add your LinkedIn profile URL]
-
 ---
 
-\<p align="center">   ⭐ If you find this project interesting, consider giving it a star!   \<br/>   \<b>Thank you for visiting my project! ❤️\</b> \</p>
+<p align="center">   ⭐ If you find this project interesting, consider giving it a star!   <br/>   <b>Thank you for visiting my project! ❤️</b> </p>
